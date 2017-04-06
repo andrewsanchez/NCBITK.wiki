@@ -1,6 +1,6 @@
 * Separate Curation and Filtering
-  - [ ] Decide which functions/modules stay in NCBITK
-  - [ ] Decide which functions/modules get moved to Genbank Filter
+  - [x] Decide which functions/modules stay in NCBITK
+  - [x] Decide which functions/modules get moved to Genbank Filter
 * TODO Testing
   - [ ] Replicate use cases for NCBITK
     + Make sure changes are reported

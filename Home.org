@@ -1,3 +1,3 @@
 Welcome to the NCBITK wiki!
 
-[[NCBITK-Workflow.svg][ncbitk workflow diagram]]
+[[.img/NCBITK-Workflow.svg][ncbitk workflow diagram]]

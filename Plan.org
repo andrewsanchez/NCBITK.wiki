@@ -1,0 +1,3 @@
+* Separate Curation and Filtering
+  - [ ] Decide which functions/modules stay in NCBITK
+  - [ ] Decide which functions/modules get moved to Genbank Filter
